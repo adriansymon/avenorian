@@ -12,7 +12,7 @@
     <a href="#studio-philosophy">Studio Philosophy</a> ·
     <a href="https://adriansymon.github.io/adrian/#home">Creator Portfolio</a>
   </p>
-  <p><strong>Website Edition 2.4 — Studio Access</strong> · Established 2026</p>
+  <p><strong>Website Edition 2.5 — Expedition Horizon</strong> · Established 2026</p>
 </div>
 
 ---
@@ -43,8 +43,19 @@ The studio's first released game, **Trail & Hearth**, and its developing regiona
 
 | Game | Status | Version / entry | Experience |
 | --- | --- | --- | --- |
+| [**Peakbound: Taiwan Edition**](https://peakbound-taiwan.vercel.app/) | Public Preview | December 18, 2026 | Real-world adventure companion |
 | [**Trail & Hearth**](https://github.com/adriansymon/trail-and-hearth) | Released | v1.0.0 — The Journey Begins | Cozy hiking, adventure and life simulation |
 | **Summit Calling: Friends of Baguashan** (八卦山山行記) | In development | Entry 01 — Early playable prototype | Storybook 3D hiking and friendship adventure |
+
+### Peakbound: Taiwan Edition
+
+**Explore Taiwan. Collect Summits. Preserve Your Journey.**
+
+[Open the public preview](https://peakbound-taiwan.vercel.app/) · [Explore the gallery](https://adriansymon.github.io/avenorian/#peakbound)
+
+Peakbound turns real hikes into a personal collection of mountain cards. Explore 207 peaks across Taiwan's Baiyue (100), Xiao Baiyue (100) and Guguan Seven Heroes (7). Plan an outing at Base camp, browse maps in the Peak atlas and record a summit with a photo, GPS, GPX or manual entry. Revisit milestones in your passport, trophy case and field journal.
+
+The public preview opened on December 18, 2026. The full launch is targeted for **December 29, 2026** in Taiwan. The gallery uses desktop and mobile captures of the v0.7.0 interface. The public build may differ. Peakbound stores progress locally, so export a backup before switching devices.
 
 ### Trail & Hearth
 
@@ -119,7 +130,7 @@ The **Studio Horizon** website presents the Voyager as an interactive faceted Am
 
 ## Studio Website
 
-**Current website edition: 2.4 — Studio Access**
+**Current website edition: 2.5 — Expedition Horizon**
 
 Visit the [Avenorian Studios website](https://adriansymon.github.io/avenorian/) to explore the game collection, the Summit Calling series, the studio philosophy, development direction and creative ecosystem.
 
@@ -138,6 +149,7 @@ Visit the [Avenorian Studios website](https://adriansymon.github.io/avenorian/) 
 
 | Edition | Highlights |
 | --- | --- |
+| **2.5 — Expedition Horizon** | Added Peakbound, a bilingual six-screen gallery with desktop and mobile views, rotating hero cards and preview filters. |
 | **2.4 — Studio Access** | Redesigned footer, full English and Traditional Chinese localization, legal and credits dialogs, and privacy-conscious contact navigation. |
 | **2.3.1 — Dark Mode & Link Refinement** | Transparent, contrast-adjusted ecosystem logos in dark mode; corrected Studio GitHub links; removed redundant Creator GitHub link. |
 | **2.3** | Faceted Amethyst Crystal Voyager presentation, refined hero typography and balanced tagline composition; removed the establishment year from the hero. |
@@ -178,11 +190,16 @@ Download or open `index.html` in a modern web browser. No build process, package
 
 For further guidance, see the [official GitHub Pages publishing documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site).
 
+### Updating Peakbound at launch
+
+In `index.html`, find `const peakRelease`. The countdown uses calendar days until December 29 in Taiwan (UTC+8). At the target date the preview stays open and the site displays “Launch awaiting confirmation.” After verifying the live release, update `url` if necessary and set `confirmed` to `true`. This switches the site links, badges, filters and roadmap. Update the status and dates in this README separately.
+
 ## Development Roadmap
 
 | Focus | Direction |
 | --- | --- |
 | Foundation | Maintain the studio identity, Voyager emblem and Trail & Hearth v1.0.0 release. |
+| Peakbound | Review public preview feedback and verify the full release before changing its status. |
 | Active development | Refine Trail & Hearth v1.1 and the Friends of Baguashan protagonist and spring trailhead. |
 | Portfolio and releases | Keep game details, releases, documentation and verified play links current. |
 | Longer-term exploration | Develop original exploration, adventure, simulation and immersive game concepts. |
