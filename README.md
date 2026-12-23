@@ -43,7 +43,7 @@ The studio's first released game, **Trail & Hearth**, and its developing regiona
 
 | Game | Status | Version / entry | Experience |
 | --- | --- | --- | --- |
-| [**Peakbound: Taiwan Edition**](https://peakbound-taiwan.vercel.app/) | Public Preview | December 18, 2026 | Real-world adventure companion |
+| [**Peakbound: Taiwan Edition**](https://adriansymon.github.io/peakbound-taiwan/) | v0.7.2 available | December 22, 2026 (production) | Real-world adventure companion |
 | [**Trail & Hearth**](https://github.com/adriansymon/trail-and-hearth) | Released | v1.0.0 — The Journey Begins | Cozy hiking, adventure and life simulation |
 | **Summit Calling: Friends of Baguashan** (八卦山山行記) | In development | Entry 01 — Early playable prototype | Storybook 3D hiking and friendship adventure |
 
@@ -51,11 +51,11 @@ The studio's first released game, **Trail & Hearth**, and its developing regiona
 
 **Explore Taiwan. Collect Summits. Preserve Your Journey.**
 
-[Open the public preview](https://peakbound-taiwan.vercel.app/) · [Explore the gallery](https://adriansymon.github.io/avenorian/#peakbound)
+[Open Peakbound](https://adriansymon.github.io/peakbound-taiwan/) · [Explore the gallery](https://adriansymon.github.io/avenorian/#peakbound)
 
-Peakbound turns real hikes into a personal collection of mountain cards. Explore 207 peaks across Taiwan's Baiyue (100), Xiao Baiyue (100) and Guguan Seven Heroes (7). Plan an outing at Base camp, browse maps in the Peak atlas and record a summit with a photo, GPS, GPX or manual entry. Revisit milestones in your passport, trophy case and field journal.
+Peakbound turns real hikes into a personal collection of mountain cards. Browse 207 mountain catalog entries across Taiwan: Baiyue (100), Xiaobaiyue (100) and Guguan Seven Heroes (7). Some entries are restricted or reference locations; check official access and route information. Plan an outing at Base camp, browse maps in the Peak atlas and record a summit with a photo, GPS, GPX or manual entry. Revisit milestones in your passport, trophy case and field journal.
 
-The public preview opened on December 18, 2026. The full launch is targeted for **December 29, 2026** in Taiwan. The gallery uses desktop and mobile captures of the v0.7.0 interface. The public build may differ. Peakbound stores progress locally, so export a backup before switching devices.
+The public preview opened on December 18, 2026. v0.7.2 has been live in production since December 22, 2026. The official public launch is targeted for **December 27, 2026, 12:00 am Taiwan time (UTC+8)**. The gallery uses historical desktop and mobile screenshots of the v0.7.0 preview; the current v0.7.2 interface may differ. Peakbound stores progress locally, so export a backup before switching devices.
 
 ### Trail & Hearth
 
@@ -192,14 +192,14 @@ For further guidance, see the [official GitHub Pages publishing documentation](h
 
 ### Updating Peakbound at launch
 
-In `index.html`, find `const peakRelease`. The countdown uses calendar days until December 29 in Taiwan (UTC+8). At the target date the preview stays open and the site displays “Launch awaiting confirmation.” After verifying the live release, update `url` if necessary and set `confirmed` to `true`. This switches the site links, badges, filters and roadmap. Update the status and dates in this README separately.
+In `index.html`, find `const peakRelease`. The countdown uses the exact instant December 27, 2026, 00:00 Taiwan time (UTC+8), showing days, hours and minutes. At the target time the production app remains available and the studio displays “Official launch awaiting confirmation.” Do not change the permanent URL. Only following explicit launch approval set `confirmed` to `true`; the studio then updates the badge, date and roadmap. Update the README status separately. Preserve the legacy Vercel preview and its separate browser storage; do not delete or redirect it.
 
 ## Development Roadmap
 
 | Focus | Direction |
 | --- | --- |
 | Foundation | Maintain the studio identity, Voyager emblem and Trail & Hearth v1.0.0 release. |
-| Peakbound | Review public preview feedback and verify the full release before changing its status. |
+| Peakbound | Monitor v0.7.2 production stability and confirm official public launch only after explicit approval. |
 | Active development | Refine Trail & Hearth v1.1 and the Friends of Baguashan protagonist and spring trailhead. |
 | Portfolio and releases | Keep game details, releases, documentation and verified play links current. |
 | Longer-term exploration | Develop original exploration, adventure, simulation and immersive game concepts. |
